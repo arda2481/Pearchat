@@ -1,0 +1,6 @@
+{
+  "name": "PearChat",
+  "description": "WhatsApp-inspired cross-city peer-to-peer messaging, voice, and video calling app with unique Peer IDs, group chats, and WebRTC NAT hole-punching.",
+  "requestFramePermissions": ["CAMERA", "MICROPHONE"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

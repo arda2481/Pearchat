@@ -1,0 +1,25 @@
+{
+  "name": "pearchat-bare-worklet",
+  "version": "1.0.0",
+  "description": "Serverless Holepunch (Bare + Hyperswarm + Corestore) P2P messaging worklet for PearChat",
+  "main": "src/worklet/index.js",
+  "private": true,
+  "scripts": {
+    "start": "bare src/worklet/index.js",
+    "pack:android": "bare-pack --host android-arm64 --host android-arm --host android-x64 --linked --out ../app/src/main/assets/worklet.bundle.js src/worklet/index.js"
+  },
+  "dependencies": {
+    "b4a": "^1.6.7",
+    "bare-fs": "^4.0.0",
+    "bare-path": "^2.1.0",
+    "compact-encoding": "^2.14.0",
+    "corestore": "^7.4.0",
+    "hypercore-crypto": "^3.4.0",
+    "hyperswarm": "^4.11.0",
+    "protomux": "^3.6.0",
+    "sodium-universal": "^4.0.0"
+  },
+  "devDependencies": {
+    "bare-pack": "^1.8.0"
+  }
+}
